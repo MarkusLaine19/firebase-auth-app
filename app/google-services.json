@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "231588396032",
+    "project_id": "fir-auth-app-26bb2",
+    "storage_bucket": "fir-auth-app-26bb2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:231588396032:android:39b33900082ac50b1e6ce5",
+        "android_client_info": {
+          "package_name": "com.markus.authapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAXQNP7rYRTxn91W-FclT0wwcxtJE56z4Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

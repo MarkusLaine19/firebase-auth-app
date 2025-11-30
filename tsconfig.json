@@ -13,5 +13,5 @@
     "**/*.tsx",
     ".expo/types/**/*.ts",
     "expo-env.d.ts"
-  ]
+, "app/tabs/LoginScreen.js", "app/tabs/RegisterScreen.js", "app/tabs/WelcomeScreen.js", "app/App.js"  ]
 }
